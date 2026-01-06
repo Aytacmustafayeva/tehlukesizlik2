@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Uşaq Qoruyucusu - Uşaqların təhlükəsizliyini təmin edən təcili məlumat sistemi">
+  <title>🆘 Təcili Məlumat - Uşaq Profili</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header-top">
+  <div class="container-top">
+    <div class="logo">
+      🛡️ Uşaq Qoruyucusu
+    </div>
+    <nav>
+      <ul class="menu">
+        <li><a href="#ana-sehife">Ana Səhifə</a></li>
+        <li><a href="#haqqimizda">Haqqımızda</a></li>
+        <li><a href="#xidmetler">Xidmətlər</a></li>
+        <li><a href="#elaqe">Əlaqə</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="content">
+  <div class="box">
+    <div class="red-header">
+      <div class="icon">🆘</div>
+      <h1>TƏCİLİ MƏLUMAT</h1>
+      <p>Bu uşaq yardıma ehtiyacı var!</p>
+    </div>
+
+    <div class="profile">
+      <div class="child">
+        <div class="photo">
+          <img src="photom.jpg" alt="Uşaq şəkli" id="childPhoto">
+        </div>
+        <h2 class="name" id="childName">Yüklənir...</h2>
+        <p class="age">- yaş</p>
+        <span class="blood">-</span>
+      </div>
+
+      <div class="warning">
+        <h3>⚠️ Diqqət!</h3>
+        <p>Məlumat yüklənir...</p>
+      </div>
+
+      <div class="form-box">
+        <h3>✉️ Mesaj göndər</h3>
+        <form id="msgForm">
+          <label for="userName">Adınız</label>
+          <input type="text" id="userName" placeholder="Adınız" required>
+          
+          <label for="userPhone">Telefon nömrəsi</label>
+          <input type="tel" id="userPhone" placeholder="Telefon (+994XXXXXXXXX)" required>
+          
+          <button type="submit" class="btn">Göndər</button>
+          <p id="msgError"></p>
+        </form>
+      </div>
+
+      <div class="contacts">
+        <a href="tel:+994501234567" class="contact-btn green">
+          Ana<br>050-123-45-67
+        </a>
+        <a href="tel:+994559876543" class="contact-btn blue">
+          Ata<br>055-987-65-43
+        </a>
+      </div>
+
+      <button class="btn" onclick="sendLoc()">
+        📍 Məkanımı göndər
+      </button>
+    </div>
+
+    <div class="footer-box">
+      Uşaq Qoruyucusu Sistemi
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-wrap">
+    <div class="footer-col">
+      <h3>Haqqımızda</h3>
+      <p>Uşaq Qoruyucusu - uşaqların təhlükəsizliyini təmin edən innovativ sistem.</p>
+    </div>
+    <div class="footer-col">
+      <h3>Əlaqə</h3>
+      <p>📞 <a href="tel:+994121234567">+994 12 123 45 67</a></p>
+      <p>✉️ <a href="mailto:info@usaqqoruyucusu.az">info@usaqqoruyucusu.az</a></p>
+      <p>📍 Bakı, Azərbaycan</p>
+    </div>
+    <div class="footer-col">
+      <h3>Keçidlər</h3>
+      <a href="#privacy">Məxfilik Siyasəti</a>
+      <a href="#terms">İstifadə Şərtləri</a>
+      <a href="#support">Dəstək</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Uşaq Qoruyucusu. Bütün hüquqlar qorunur.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
